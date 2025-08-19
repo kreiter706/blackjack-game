@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blackjack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <h1>♠ Blackjack  ♥</h1>
+    
+    <div id="saldo">Saldo: $1000</div>
+    
+    <div class="board">
+      <!-- Sección del crupier -->
+      <div class="player-area">
+        <h2>Crupier</h2>
+        <div id="dealer-cards" class="cards"></div>
+        <div id="dealer-score"></div>
+      </div>
+      <div class="difficulty-selector">
+  <label>Dificultad actual:</label>
+  <select id="difficulty">
+    <option value="easy">Fácil</option>
+    <option value="normal" selected>Normal</option>
+    <option value="hard">Difícil</option>
+  </select>
+</div>
+      <!-- Sección del jugador -->
+      <div class="player-area">
+        <h2>Jugador</h2>
+        <div id="player-cards" class="cards"></div>
+        <div id="player-score"></div>
+      </div>
+    </div>
+
+
+
+    <div id="controls">
+      <input type="number" id="apuesta" placeholder="Apuesta" min="10" max="500" value="100">
+      <button id="btnNuevo">Nuevo Juego</button>
+      <button id="btnPedir">Pedir Carta</button>
+      <button id="btnPlantarse">Plantarse</button>
+    </div>
+
+    <div id="mensaje"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
